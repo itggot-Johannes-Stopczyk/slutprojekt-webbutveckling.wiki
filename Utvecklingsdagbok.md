@@ -1,3 +1,11 @@
+# 18-05-2018
+## Vad har du gjort idag?
+Satt upp stasis för mitt projekt och börjat på min framsida.
+## Vad var svårt/vad har du lärt dig?
+Hur stasis fungerar helt och hur man arbetar med ikoner.
+## vad ska du göra tills nästa gång?
+Fortsätta med min planering.
+
 # 04-05-2018
 ## Vad har du gjort idag?
 Fortsatt med mina skisser för hemsidan för både mobil och desktop versionen
